@@ -4,4 +4,9 @@ class ShoppingCart:
         self.items = []
 
     def remove_item(self, item):
-        self.items.remove(item)
+        self.items.remove(item) 
+    def __init__(self):
+        self.items = []
+
+    def remove_item(self, item):
+        self.items.remove(item) 
